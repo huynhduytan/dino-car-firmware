@@ -1,0 +1,15 @@
+// code test hoạt động các chân trên board
+void setup() {
+  pinMode(21, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(21, HIGH);
+  delay(1);
+  digitalWrite(21, LOW);
+  delay(1);
+}
+
+git commit -m "B4: read RFID UID via RC522/SPI, close out session
+move RST from GPIO4 (hardware-faulty on this board) to GPIO21
+confirm stable UID reads, 10/10 through ~3-4mm cardboard cover"
